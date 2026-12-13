@@ -4,8 +4,9 @@
 import os
 
 LINE = (
-    "You look great. Yes, even with toothpaste on your chin and bedhead "
-    "at full volume — wipe, sip coffee, go be somebody's good day. Love you."
+    "Morning, gorgeous — toothpaste chin, bedhead at full volume. "
+    "Wipe, sip coffee, go be someone's good day. "
+    "P.S. love you, even before coffee."
 )
 
 
