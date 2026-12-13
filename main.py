@@ -4,8 +4,8 @@
 import os
 
 LINE = (
-    "You look great. Yes, even with toothpaste on your chin — "
-    "wipe it off, drink your coffee, go be somebody's good day. Love you."
+    "You look great. Yes, even with toothpaste on your chin and bedhead "
+    "at full volume — wipe, sip coffee, go be somebody's good day. Love you."
 )
 
 
